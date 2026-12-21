@@ -1,0 +1,22 @@
+/* 規約のページ。本文は字間を詰めない。余白と字間は em で持つ。禁則は厳しめにし、文節で折り返す。 */
+:root{color-scheme:light;--ink:#3d2a47;--soft:#7a6585;--line:#eadff0;--bg:#fffaf5;--pink:#ff7fa3}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.9 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
+  letter-spacing:0;line-break:strict;word-break:auto-phrase;overflow-wrap:anywhere;text-wrap:pretty;hanging-punctuation:allow-end}
+main{max-width:40em;margin:0 auto;padding:2.5em 1.6em 4em}
+h1{font-size:1.5em;line-height:1.5;margin:0 0 .4em;color:var(--pink);text-wrap:balance}
+.date{color:var(--soft);font-size:.9em;margin:0 0 2em}
+h2{font-size:1.1em;line-height:1.6;margin:2.2em 0 .6em;padding-top:1.2em;border-top:.06em solid var(--line);text-wrap:balance}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.4em}
+li{margin:0 0 .5em;padding-left:.2em}
+a{color:#c0457a;text-underline-offset:.2em}
+dl{margin:0 0 1.2em}
+dt{font-weight:700;margin:1.1em 0 .2em}
+dd{margin:0;padding-left:1em}
+table{border-collapse:collapse;width:100%;margin:0 0 1.2em;font-size:.95em}
+th,td{border:.06em solid var(--line);padding:.7em .9em;text-align:left;vertical-align:top}
+th{background:#fff1f5;white-space:nowrap}
+footer{max-width:40em;margin:0 auto;padding:0 1.6em 3em;font-size:.85em;line-height:2;color:#8a7a92;word-break:keep-all;overflow-wrap:anywhere}
+footer a{color:inherit;margin-right:.2em}
